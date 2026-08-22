@@ -1,0 +1,344 @@
+{
+  "LAP-APP-APP-078": {
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "category": "laptops",
+    "brand": "Apple",
+    "cost_price": 127499.36,
+    "list_price": 169999.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 24
+  },
+  "LAP-ASU-ASU-079": {
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "category": "laptops",
+    "brand": "Asus",
+    "cost_price": 114749.36,
+    "list_price": 152999.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 45
+  },
+  "LAP-HUA-HUA-080": {
+    "name": "Huawei Matebook X Pro",
+    "category": "laptops",
+    "brand": "Huawei",
+    "cost_price": 89249.36,
+    "list_price": 118999.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 75
+  },
+  "LAP-LEN-LEN-081": {
+    "name": "Lenovo Yoga 920",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "cost_price": 70124.36,
+    "list_price": 93499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 40
+  },
+  "LAP-DEL-DEL-082": {
+    "name": "New DELL XPS 13 9300 Laptop",
+    "category": "laptops",
+    "brand": "Dell",
+    "cost_price": 95624.36,
+    "list_price": 127499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 74
+  },
+  "MOB-AMA-AMA-099": {
+    "name": "Amazon Echo Plus",
+    "category": "mobile-accessories",
+    "brand": "Amazon",
+    "cost_price": 6374.36,
+    "list_price": 8499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 61
+  },
+  "MOB-APP-APP-100": {
+    "name": "Apple Airpods",
+    "category": "mobile-accessories",
+    "brand": "Apple",
+    "cost_price": 8286.86,
+    "list_price": 11049.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 67
+  },
+  "MOB-APP-APP-101": {
+    "name": "Apple AirPods Max Silver",
+    "category": "mobile-accessories",
+    "brand": "Apple",
+    "cost_price": 35061.86,
+    "list_price": 46749.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 59
+  },
+  "MOB-APP-APP-102": {
+    "name": "Apple Airpower Wireless Charger",
+    "category": "mobile-accessories",
+    "brand": "Apple",
+    "cost_price": 5099.36,
+    "list_price": 6799.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 1
+  },
+  "MOB-APP-APP-103": {
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "category": "mobile-accessories",
+    "brand": "Apple",
+    "cost_price": 6374.36,
+    "list_price": 8499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 27
+  },
+  "MOB-APP-APP-104": {
+    "name": "Apple iPhone Charger",
+    "category": "mobile-accessories",
+    "brand": "Apple",
+    "cost_price": 1274.36,
+    "list_price": 1699.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 31
+  },
+  "MOB-APP-APP-105": {
+    "name": "Apple MagSafe Battery Pack",
+    "category": "mobile-accessories",
+    "brand": "Apple",
+    "cost_price": 6374.36,
+    "list_price": 8499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 1
+  },
+  "MOB-APP-APP-106": {
+    "name": "Apple Watch Series 4 Gold",
+    "category": "mobile-accessories",
+    "brand": "Apple",
+    "cost_price": 22311.86,
+    "list_price": 29749.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 33
+  },
+  "MOB-BEA-BEA-107": {
+    "name": "Beats Flex Wireless Earphones",
+    "category": "mobile-accessories",
+    "brand": "Beats",
+    "cost_price": 3186.86,
+    "list_price": 4249.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 50
+  },
+  "MOB-APP-IPH-108": {
+    "name": "iPhone 12 Silicone Case with MagSafe Plum",
+    "category": "mobile-accessories",
+    "brand": "Apple",
+    "cost_price": 1911.86,
+    "list_price": 2549.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 69
+  },
+  "MOB-TEC-MON-109": {
+    "name": "Monopod",
+    "category": "mobile-accessories",
+    "brand": "TechGear",
+    "cost_price": 1274.36,
+    "list_price": 1699.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 48
+  },
+  "MOB-GAD-SEL-110": {
+    "name": "Selfie Lamp with iPhone",
+    "category": "mobile-accessories",
+    "brand": "GadgetMaster",
+    "cost_price": 955.61,
+    "list_price": 1274.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 58
+  },
+  "MOB-SNA-SEL-111": {
+    "name": "Selfie Stick Monopod",
+    "category": "mobile-accessories",
+    "brand": "SnapTech",
+    "cost_price": 828.11,
+    "list_price": 1104.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 11
+  },
+  "MOB-PRO-STU-112": {
+    "name": "TV Studio Camera Pedestal",
+    "category": "mobile-accessories",
+    "brand": "ProVision",
+    "cost_price": 31874.36,
+    "list_price": 42499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 15
+  },
+  "SMA-APP-IPH-121": {
+    "name": "iPhone 5s",
+    "category": "smartphones",
+    "brand": "Apple",
+    "cost_price": 12749.36,
+    "list_price": 16999.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 25
+  },
+  "SMA-APP-IPH-122": {
+    "name": "iPhone 6",
+    "category": "smartphones",
+    "brand": "Apple",
+    "cost_price": 19124.36,
+    "list_price": 25499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 60
+  },
+  "SMA-APP-IPH-123": {
+    "name": "iPhone 13 Pro",
+    "category": "smartphones",
+    "brand": "Apple",
+    "cost_price": 70124.36,
+    "list_price": 93499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 56
+  },
+  "SMA-APP-IPH-124": {
+    "name": "iPhone X",
+    "category": "smartphones",
+    "brand": "Apple",
+    "cost_price": 57374.36,
+    "list_price": 76499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 37
+  },
+  "SMA-OPP-OPP-125": {
+    "name": "Oppo A57",
+    "category": "smartphones",
+    "brand": "Oppo",
+    "cost_price": 15936.86,
+    "list_price": 21249.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 19
+  },
+  "SMA-OPP-OPP-126": {
+    "name": "Oppo F19 Pro Plus",
+    "category": "smartphones",
+    "brand": "Oppo",
+    "cost_price": 25499.36,
+    "list_price": 33999.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 78
+  },
+  "SMA-OPP-OPP-127": {
+    "name": "Oppo K1",
+    "category": "smartphones",
+    "brand": "Oppo",
+    "cost_price": 19124.36,
+    "list_price": 25499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 55
+  },
+  "SMA-REA-REA-128": {
+    "name": "Realme C35",
+    "category": "smartphones",
+    "brand": "Realme",
+    "cost_price": 9561.86,
+    "list_price": 12749.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 48
+  },
+  "SMA-REA-REA-129": {
+    "name": "Realme X",
+    "category": "smartphones",
+    "brand": "Realme",
+    "cost_price": 19124.36,
+    "list_price": 25499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 12
+  },
+  "SMA-REA-REA-130": {
+    "name": "Realme XT",
+    "category": "smartphones",
+    "brand": "Realme",
+    "cost_price": 22311.86,
+    "list_price": 29749.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 80
+  },
+  "SMA-SAM-SAM-131": {
+    "name": "Samsung Galaxy S7",
+    "category": "smartphones",
+    "brand": "Samsung",
+    "cost_price": 19124.36,
+    "list_price": 25499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 67
+  },
+  "SMA-SAM-SAM-132": {
+    "name": "Samsung Galaxy S8",
+    "category": "smartphones",
+    "brand": "Samsung",
+    "cost_price": 31874.36,
+    "list_price": 42499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 0
+  },
+  "SMA-SAM-SAM-133": {
+    "name": "Samsung Galaxy S10",
+    "category": "smartphones",
+    "brand": "Samsung",
+    "cost_price": 44624.36,
+    "list_price": 59499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 19
+  },
+  "SMA-VIV-VIV-134": {
+    "name": "Vivo S1",
+    "category": "smartphones",
+    "brand": "Vivo",
+    "cost_price": 15936.86,
+    "list_price": 21249.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 50
+  },
+  "SMA-VIV-VIV-135": {
+    "name": "Vivo V9",
+    "category": "smartphones",
+    "brand": "Vivo",
+    "cost_price": 19124.36,
+    "list_price": 25499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 82
+  },
+  "SMA-VIV-VIV-136": {
+    "name": "Vivo X21",
+    "category": "smartphones",
+    "brand": "Vivo",
+    "cost_price": 31874.36,
+    "list_price": 42499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 7
+  },
+  "TAB-APP-IPA-159": {
+    "name": "iPad Mini 2021 Starlight",
+    "category": "tablets",
+    "brand": "Apple",
+    "cost_price": 31874.36,
+    "list_price": 42499.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 47
+  },
+  "TAB-SAM-SAM-160": {
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "category": "tablets",
+    "brand": "Samsung",
+    "cost_price": 38249.36,
+    "list_price": 50999.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 62
+  },
+  "TAB-SAM-SAM-161": {
+    "name": "Samsung Galaxy Tab White",
+    "category": "tablets",
+    "brand": "Samsung",
+    "cost_price": 22311.86,
+    "list_price": 29749.15,
+    "min_margin_pct": 0.15,
+    "stock_available": 92
+  }
+}
